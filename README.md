@@ -1,5 +1,8 @@
 <a href="https://dangtuankiet.cv/">
-  <img src="./hanoi.svg" width="100%" alt="Đặng Tuấn Kiệt (CuKi) · Data Science at VinUniversity · Hanoi, Vietnam">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="https://raw.githubusercontent.com/Cuki2910/Cuki2910/main/hanoi.webp">
+    <img src="https://raw.githubusercontent.com/Cuki2910/Cuki2910/main/hanoi.png" width="100%" alt="Đặng Tuấn Kiệt (CuKi) · Data Science at VinUniversity · Hanoi, Vietnam">
+  </picture>
 </a>
 
 <p align="center">
