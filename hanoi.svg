@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="360" viewBox="0 0 1200 360">
+  <title>Đặng Tuấn Kiệt · Data Science at VinUniversity</title>
+  <desc>A train passes Turtle Tower on Hoàn Kiếm Lake at sunset in Hanoi.</desc>
+  <style>
+    text { font-family: "Avenir Next", "Trebuchet MS", "DejaVu Sans", sans-serif }
+    @media (prefers-reduced-motion: no-preference) {
+      #train { animation: ride 18s linear -7s infinite }
+      @keyframes ride { from { transform: translateX(1200px) } to { transform: translateX(-640px) } }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#fff7df"/><stop offset="1" stop-color="#ffd399"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ff633c"/><stop offset="1" stop-color="#ffab50"/>
+    </linearGradient>
+    <pattern id="windows" width="9" height="8" patternUnits="userSpaceOnUse">
+      <rect width="6" height="4" fill="#ffedc7" opacity=".45"/>
+    </pattern>
+    <path id="trees" d="M0 0v-16q7-16 23-12a31 31 0 0 1 52 5q23-10 29 9 9-10 21-7 13-25 33-12 28-7 42 19V0Z"/>
+    <path id="bird" d="M-15-5Q-6-7 0 2 5-8 17-10 7-5 1 6H-1Q-5-2-15-5"/>
+    <path id="arch" d="M-9 0v-16q9-23 18 0V0"/>
+    <g id="floor">
+      <path fill="#ffc66e" d="M-55-38H55V0H-55Z"/>
+      <path fill="#bb5735" d="M-55-38H55v7H-55ZM-49-30h3v30h-3zm33 0h3v30h-3zm29 0h3v30h-3zm33 0h3v30h-3z"/>
+      <g fill="#153949"><use xlink:href="#arch" x="-30"/><use xlink:href="#arch"/><use xlink:href="#arch" x="30"/></g>
+      <path fill="#153949" d="M-66-44H66l-9 7H-57ZM-62-4H62v6H-62Z"/>
+    </g>
+    <g id="car">
+      <rect x="6" width="142" height="9" rx="4" fill="#123642"/>
+      <rect x="5" y="-36" width="150" height="37" rx="4" fill="#fff4ce"/>
+      <path fill="#158477" d="M5-33h150v5H5ZM5-13h150V0H5Z"/>
+      <path stroke="#ffad41" stroke-width="3" d="M5-12h150"/>
+      <path stroke="#123642" stroke-width="10" stroke-dasharray="13 4" d="M14-21h132"/>
+      <path stroke="#123642" stroke-width="2" d="M5-34h150M5 0h150"/>
+      <path fill="#123642" d="M154-29h6v26h-6Z"/>
+    </g>
+    <g id="cab">
+      <use xlink:href="#car"/>
+      <path fill="#123642" d="M17-36H3Q-5-36-17-14L-13 1H17Z"/>
+      <path fill="#158477" d="M-15-12h32v11h-29Z"/>
+      <path fill="#fff4ce" d="M5-32h7v17h-23Z"/>
+      <path fill="#32616b" d="M6-30h4v13H-7Z"/>
+      <circle cx="-9" cy="-8" r="2.5" fill="#fff4ce"/>
+    </g>
+    <pattern id="bridge" width="180" height="40" patternUnits="userSpaceOnUse">
+      <path d="M0 0H180V40H169Q163 14 126 14H54Q17 14 11 40H0Z" fill="#113544"/>
+      <path stroke="#407072" stroke-width="3" d="M0 6H180"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#sky)"/>
+  <circle cx="938" cy="157" r="129" fill="url(#sun)"/>
+  <path fill="#fff9e3" d="M564 100q52-9 98-8 17-23 47-14 17-38 57-12 24-5 44 12l92 3-173 6-9 11ZM998 113l102-9q23-26 50-14 18-18 50-15v38Z"/>
+  <g fill="#174455">
+    <use xlink:href="#bird" transform="translate(760 127) rotate(12)"/>
+    <use xlink:href="#bird" transform="translate(806 107) scale(.65)"/>
+    <use xlink:href="#bird" transform="translate(793 147) scale(.5)"/>
+  </g>
+  <path fill="#dfa673" d="M368 256q182-47 276-30l94-46 60 27 52-25 125 54 115-44 110 18v81H368Z"/>
+  <path fill="#77a599" d="M330 265h187v-21h23v-13h25v16h10v-40h28v23h17v-46h24v-35h8v-14h8v14h8v72h6v-32h20v44h16v-28h32v28h22v-17h16v39h227v-42h42v17h24v-71h27v-26h35v100h65v56H330Z"/>
+  <path fill="url(#windows)" d="M645 152h22v76h-22zm-68 57h24v26h-24zm135 0h28v33h-28zm390-73h31v89h-31Z"/>
+  <g fill="#367675">
+    <use xlink:href="#trees" transform="translate(436 263) scale(1.1 .65)"/>
+    <use xlink:href="#trees" x="618" y="263"/>
+    <use xlink:href="#trees" transform="translate(1000 262) scale(1 1.5)"/>
+  </g>
+  <path fill="#4da9a0" d="M0 263h1200v97H0Z"/>
+  <path fill="#ffcf85" d="M684 263h416l-220 8 140 4-214 5 168 7-255-1 96-5-85-5 129-6Z"/>
+  <path stroke="#add6b5" stroke-width="3" d="M38 273h126m31 0h274m-205 11h132m94-5h147m-83-9h90m382 8h109m-655 13h210m-89 13h359m32-14h63M0 340h1200"/>
+  <g transform="translate(924 261)">
+    <use xlink:href="#floor"/>
+    <use xlink:href="#floor" transform="translate(0 -42) scale(.84 .86)"/>
+    <use xlink:href="#floor" transform="translate(0 -78) scale(.55 .65)"/>
+    <path fill="#173747" d="M-44-117Q-31-108-16-121L-9-127H9L16-121Q31-108 44-117L33-105H-33ZM-4-126L0-140L4-126Z"/>
+    <path stroke="#b8502c" stroke-width="3" d="M-29-111H29"/>
+    <path fill="#144852" d="M-117 5q9-12 37-13 15-11 27 4H44q13-14 29-3 12-15 32 2l22 10Z"/>
+  </g>
+  <g fill="#194b55">
+    <use xlink:href="#trees" transform="translate(-38 284) scale(1.35 1.7)"/>
+    <use xlink:href="#trees" x="220" y="282"/>
+    <use xlink:href="#trees" transform="translate(1081 291) scale(1.4 2.9)"/>
+  </g>
+  <path fill="#103746" d="M0 278h407l163 15H0ZM1200 286h-126l-108 12h234Z"/>
+  <g fill="#113544">
+    <path stroke="#113544" stroke-width="5" d="M65 57h102"/>
+    <circle cx="65" cy="57" r="10" fill="#f46538"/>
+    <circle cx="116" cy="57" r="8" fill="#128778"/>
+    <circle cx="167" cy="57" r="7" fill="#fff3d8" stroke="#113544" stroke-width="5"/>
+    <text x="194" y="64" font-size="21" font-weight="700" letter-spacing="4">CUKI2910</text>
+    <text x="57" y="152" font-size="74" font-weight="800" letter-spacing="-1" textLength="558" lengthAdjust="spacingAndGlyphs">Đặng Tuấn Kiệt</text>
+    <text x="62" y="201" font-size="31" font-weight="600">Data Science at VinUniversity</text>
+  </g>
+  <path stroke="#113544" stroke-width="6" d="M0 316h1200"/>
+  <path fill="url(#bridge)" d="M0 320h1200v40H0Z"/>
+  <g transform="translate(0 306)">
+    <g id="train">
+      <use xlink:href="#cab"/>
+      <use xlink:href="#car" x="155"/>
+      <use xlink:href="#car" x="310"/>
+      <use xlink:href="#cab" transform="translate(625 0) scale(-1 1)"/>
+    </g>
+  </g>
+</svg>
