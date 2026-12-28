@@ -1,8 +1,8 @@
 <p>
 <a href="https://dangtuankiet.cv/">
   <picture>
-    <source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="https://raw.githubusercontent.com/Cuki2910/Cuki2910/main/hanoi.webp">
-    <img src="https://raw.githubusercontent.com/Cuki2910/Cuki2910/main/hanoi.png" width="100%" alt="Đặng Tuấn Kiệt (CuKi) · Data Science at VinUniversity · Hanoi, Vietnam">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Cuki2910/Cuki2910/main/assets/banner-still.svg">
+    <img src="https://raw.githubusercontent.com/Cuki2910/Cuki2910/main/assets/banner.svg" width="100%" alt="Đặng Tuấn Kiệt (CuKi) · Data Science at VinUniversity · Hanoi, Vietnam">
   </picture>
 </a>
 </p>
@@ -35,24 +35,24 @@ Hi, I'm **Kiệt** (CuKi). I study Data Science at **VinUniversity** in Hanoi.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Cuki2910/mobility_capability_study"><img src="assets/ocean-park.svg" width="100%" alt="Map of 462 grid cells in Ocean Park, colored by how many places are within a 15-minute walk"></a>
+      <a href="https://github.com/Cuki2910/mobility_capability_study"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Cuki2910/Cuki2910/main/assets/ocean-park-still.svg"><img src="https://raw.githubusercontent.com/Cuki2910/Cuki2910/main/assets/ocean-park.svg" width="100%" alt="Map of 462 grid cells in Ocean Park, colored by how many places are within a 15-minute walk"></picture></a>
       <br><strong><a href="https://github.com/Cuki2910/mobility_capability_study">Ocean Park</a></strong>
       <br>Maps of walkability and transport access across 462 grid cells in Hanoi's Ocean Park.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Cuki2910/legal_cf_bench"><img src="assets/legal-qa.svg" width="100%" alt="A supplier is liable for a missed delivery. An earthquake changes the verdict to no; owning three trucks leaves it at yes"></a>
+      <a href="https://github.com/Cuki2910/legal_cf_bench"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Cuki2910/Cuki2910/main/assets/legal-qa-still.svg"><img src="https://raw.githubusercontent.com/Cuki2910/Cuki2910/main/assets/legal-qa.svg" width="100%" alt="A supplier is liable for a missed delivery. An earthquake changes the verdict to no; owning three trucks leaves it at yes"></picture></a>
       <br><strong><a href="https://github.com/Cuki2910/legal_cf_bench">Legal QA</a></strong>
       <br>Ten cases with fictional rules to test when changing one fact should change a model's answer.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Cuki2910/M2G-NET"><img src="assets/m2g-net.svg" width="100%" alt="Rider role, rider traits, road, environment and site feed a gated fusion step that predicts red-light, turn-signal, helmet and phone behavior"></a>
+      <a href="https://github.com/Cuki2910/M2G-NET"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Cuki2910/Cuki2910/main/assets/m2g-net-still.svg"><img src="https://raw.githubusercontent.com/Cuki2910/Cuki2910/main/assets/m2g-net.svg" width="100%" alt="Rider role, rider traits, road, environment and site feed a gated fusion step that predicts red-light, turn-signal, helmet and phone behavior"></picture></a>
       <br><strong><a href="https://github.com/Cuki2910/M2G-NET">M2G-Net</a></strong>
       <br>A neural network that predicts four risky riding behaviors at once, trained and tested on synthetic data.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Cuki2910/CareerMapVN"><img src="assets/careermap-vn.svg" width="100%" alt="Map of Vietnam with job postings by province; Hà Nội and Hồ Chí Minh City have the most"></a>
+      <a href="https://github.com/Cuki2910/CareerMapVN"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Cuki2910/Cuki2910/main/assets/careermap-vn-still.svg"><img src="https://raw.githubusercontent.com/Cuki2910/Cuki2910/main/assets/careermap-vn.svg" width="100%" alt="Map of Vietnam with job postings by province; Hà Nội and Hồ Chí Minh City have the most"></picture></a>
       <br><strong><a href="https://github.com/Cuki2910/CareerMapVN">CareerMapVN</a></strong>
       <br>Our team analyzed 38,787 job postings and found 2,122 roles outside the data field that still required data skills. I built the crawler, data pipeline and dashboard.
     </td>
