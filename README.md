@@ -66,6 +66,6 @@ I lead **Vintelligence**, VinUniversity's AI and data science club, where we org
 I'm open to internships and research collaborations. [Email me](mailto:25kiet.dt@vinuni.edu.vn) or [connect on LinkedIn](https://www.linkedin.com/in/cuki2910/).
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Cuki2910/Cuki2910@output/github-contribution-grid-snake-dark.svg">
-  <img width="100%" alt="Animated snake tracing my GitHub contributions" src="https://cdn.jsdelivr.net/gh/Cuki2910/Cuki2910@output/github-contribution-grid-snake.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://cdn.jsdelivr.net/gh/Cuki2910/Cuki2910@output/contribution-city-still.svg">
+  <img width="100%" alt="My last year of GitHub contributions drawn as a city beside Turtle Tower, with one building for each active day" src="https://cdn.jsdelivr.net/gh/Cuki2910/Cuki2910@output/contribution-city.svg">
 </picture>
